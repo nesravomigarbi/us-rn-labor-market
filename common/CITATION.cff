@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite the underlying dataset."
+type: software
+title: "us-rn-labor-market"
+version: "1.0.0"
+authors:
+  - family-names: Vomigarbi
+    given-names: Nesra
+    email: "data@roundlyhq.com"
+    affiliation: "Roundly"
+license: "MIT AND CC-BY-4.0"
+repository-code: "https://github.com/roundlyhq/us-rn-labor-market"
+url: "https://roundlyhq.com/"
+keywords:
+  - registered nurses
+  - nurse salary
+  - BLS
+  - OEWS
+  - labor market
+preferred-citation:
+  type: dataset
+  authors:
+    - family-names: Vomigarbi
+      given-names: Nesra
+      affiliation: "Roundly"
+  title: "US Registered Nurse Salary & Job Outlook by State 2025"
+  version: "1.0.0"
+  doi: "10.5281/zenodo.24524984"
+  year: 2026
+  publisher: "Roundly"

@@ -1,0 +1,81 @@
+{
+  "name": "us-rn-labor-market",
+  "version": "1.0.0",
+  "description": "US registered nurse (RN) wages, employment and job outlook by state and metro area, from BLS OEWS May 2025 and 2024-34 state projections. Offline, typed, zero dependencies.",
+  "author": {
+    "name": "Nesra Vomigarbi",
+    "email": "data@roundlyhq.com",
+    "url": "https://roundlyhq.com/"
+  },
+  "license": "(MIT AND CC-BY-4.0)",
+  "homepage": "https://roundlyhq.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/roundlyhq/us-rn-labor-market.git",
+    "directory": "npm"
+  },
+  "bugs": {
+    "url": "https://github.com/roundlyhq/us-rn-labor-market/issues"
+  },
+  "keywords": [
+    "registered nurse",
+    "nurse salary",
+    "RN salary",
+    "nursing",
+    "nursing shortage",
+    "healthcare workforce",
+    "BLS",
+    "OEWS",
+    "employment projections",
+    "labor market",
+    "wages",
+    "salary by state",
+    "open data",
+    "dataset",
+    "United States"
+  ],
+  "type": "module",
+  "main": "./src/index.cjs",
+  "module": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js",
+      "require": "./src/index.cjs"
+    },
+    "./core": {
+      "types": "./types/core.d.ts",
+      "import": "./src/core.js",
+      "require": "./src/core.cjs"
+    },
+    "./data/states.json": "./data/states.json",
+    "./data/metros.json": "./data/metros.json",
+    "./data/projections.json": "./data/projections.json",
+    "./data/industries.json": "./data/industries.json",
+    "./data/occupations.json": "./data/occupations.json",
+    "./data/meta.json": "./data/meta.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "data",
+    "types",
+    "LICENSE",
+    "LICENSE-MIT",
+    "LICENSE-DATA",
+    "LICENSE-NOTICE",
+    "README.md",
+    "CITATION.cff"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build:cjs": "node scripts/gen-cjs.mjs",
+    "test": "node --test test/*.test.js test/*.test.cjs",
+    "typecheck": "tsc --noEmit -p test/tsconfig.json",
+    "prepack": "node scripts/gen-cjs.mjs"
+  }
+}

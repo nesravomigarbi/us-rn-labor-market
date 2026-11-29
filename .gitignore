@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-out/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.wrangler/
+.wrangler-dryrun/
+.dev.vars
+*.tgz
+_internal/
+PREVIEW.md

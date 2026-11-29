@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "us-rn-labor-market-api",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-29",
+  // Deploy into the Cloudflare account that holds the roundlyhq.com zone.
+  // account_id comes from CLOUDFLARE_ACCOUNT_ID at deploy time.
+  "workers_dev": true,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "api.roundlyhq.com", "custom_domain": true }
+  ],
+  "observability": { "enabled": true }
+}

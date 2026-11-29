@@ -1,0 +1,14 @@
+This package contains both software and data.
+
+- The library code is licensed under the MIT License. See LICENSE-MIT.
+- The bundled dataset (RN wages, employment and projections) is licensed under
+  Creative Commons Attribution 4.0 International (CC BY 4.0). See LICENSE-DATA.
+
+Underlying figures come from the U.S. Bureau of Labor Statistics (OEWS May 2025,
+Employment Projections 2025-2035), which are works of the U.S. federal
+government in the public domain (17 U.S.C. 105), and from Projections Central
+(state labor market information agencies, 2024-2034 long-term projections).
+Attribution to the original publishers is kept in the bundled metadata.
+
+Compilation, joins and derived fields: Nesra Vomigarbi, Roundly.
+Dataset DOI: https://doi.org/10.5281/zenodo.24524984

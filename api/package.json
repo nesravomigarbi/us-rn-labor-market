@@ -1,0 +1,20 @@
+{
+  "name": "us-rn-labor-market-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free, keyless JSON API for US registered nurse wages, employment and projections (BLS OEWS May 2025). Cloudflare Worker.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "sync": "cp ../npm/src/core.js src/core.js",
+    "dev": "npm run sync && wrangler dev",
+    "test": "npm run sync && node --test test/*.test.js",
+    "check": "npm run sync && wrangler deploy --dry-run --outdir .wrangler-dryrun",
+    "deploy": "npm run sync && wrangler deploy",
+    "spec": "node --input-type=module -e \"import {buildOpenApi} from './src/openapi.js'; import fs from 'node:fs'; fs.writeFileSync('openapi.json', JSON.stringify(buildOpenApi('https://api.roundlyhq.com'), null, 2)+'\\n')\"",
+    "lint:spec": "npx -y @redocly/cli@latest lint openapi.json"
+  },
+  "devDependencies": {
+    "wrangler": "^4.169.1"
+  }
+}
