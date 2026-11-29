@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "us-rn-labor-market"
-version = "1.0.0"
+version = "1.0.1"
 description = "US registered nurse (RN) wages, employment and job outlook by state and metro area, from BLS OEWS May 2025 and 2024-34 state projections. Offline, typed, no dependencies."
 readme = "README.md"
 # SPDX expression covers both the MIT library code and the CC BY 4.0 bundled data.
@@ -41,7 +41,9 @@ dependencies = []
 us-rn-labor-market = "us_rn_labor_market.__main__:main"
 
 [project.urls]
-Homepage = "https://roundlyhq.com/"
+Homepage = "https://github.com/nesravomigarbi/us-rn-labor-market"
+Repository = "https://github.com/nesravomigarbi/us-rn-labor-market"
+Issues = "https://github.com/nesravomigarbi/us-rn-labor-market/issues"
 "API documentation" = "https://roundlyhq.com/data/api/"
 Dataset = "https://doi.org/10.5281/zenodo.24524984"
 

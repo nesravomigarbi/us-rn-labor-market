@@ -8,7 +8,7 @@ def test_metadata():
     assert meta["doi"] == "10.5281/zenodo.24524984"
     assert meta["license"] == "CC-BY-4.0"
     assert meta["counts"] == {"states": 55, "metros": 525, "projections": 303, "industries": 98, "occupations": 6}
-    assert rn.__version__ == "1.0.0"
+    assert rn.__version__ == "1.0.1"
 
 
 def test_list_states():

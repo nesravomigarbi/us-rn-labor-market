@@ -2,13 +2,14 @@ cff-version: 1.2.0
 message: "If you use this package, please cite the underlying dataset."
 type: software
 title: "us-rn-labor-market"
-version: "1.0.0"
+version: "1.0.1"
 authors:
   - family-names: Vomigarbi
     given-names: Nesra
     email: "data@roundlyhq.com"
     affiliation: "Roundly"
 license: "MIT AND CC-BY-4.0"
+repository-code: "https://github.com/nesravomigarbi/us-rn-labor-market"
 url: "https://roundlyhq.com/"
 keywords:
   - registered nurses

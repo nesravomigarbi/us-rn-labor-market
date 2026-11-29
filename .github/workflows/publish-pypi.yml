@@ -1,6 +1,6 @@
 # PyPI Trusted Publishing (no token stored in GitHub).
 # Before the first run: on pypi.org add a "pending publisher" for project
-# us-rn-labor-market -> GitHub repo roundlyhq/us-rn-labor-market, workflow
+# us-rn-labor-market -> GitHub repo nesravomigarbi/us-rn-labor-market, workflow
 # publish-pypi.yml, environment pypi.
 name: Publish to PyPI
 on:
