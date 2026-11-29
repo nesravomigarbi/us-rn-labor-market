@@ -42,10 +42,8 @@ us-rn-labor-market = "us_rn_labor_market.__main__:main"
 
 [project.urls]
 Homepage = "https://roundlyhq.com/"
-Repository = "https://github.com/roundlyhq/us-rn-labor-market"
-Documentation = "https://github.com/roundlyhq/us-rn-labor-market/tree/main/python"
-Issues = "https://github.com/roundlyhq/us-rn-labor-market/issues"
-DOI = "https://doi.org/10.5281/zenodo.24524984"
+"API documentation" = "https://roundlyhq.com/data/api/"
+Dataset = "https://doi.org/10.5281/zenodo.24524984"
 
 [tool.hatch.build.targets.sdist]
 include = [
