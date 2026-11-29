@@ -11,7 +11,7 @@
     "test": "npm run sync && node --test test/*.test.js",
     "check": "npm run sync && wrangler deploy --dry-run --outdir .wrangler-dryrun",
     "deploy": "npm run sync && wrangler deploy",
-    "spec": "node --input-type=module -e \"import {buildOpenApi} from './src/openapi.js'; import fs from 'node:fs'; fs.writeFileSync('openapi.json', JSON.stringify(buildOpenApi('https://api.roundlyhq.com'), null, 2)+'\\n')\"",
+    "spec": "node --input-type=module -e \"import {buildOpenApi} from './src/openapi.js'; import fs from 'node:fs'; fs.writeFileSync('openapi.json', JSON.stringify(buildOpenApi('https://roundlyhq.com/data/api'), null, 2)+'\\n')\"",
     "lint:spec": "npx -y @redocly/cli@latest lint openapi.json"
   },
   "devDependencies": {

@@ -327,9 +327,23 @@ function publicOrigin(url) {
   return local ? url.origin : `https://${url.host}`;
 }
 
+// The API lives on a path of the main site: https://roundlyhq.com/data/api/...
+export const BASE_PATH = "/data/api";
+
 export async function handle(request) {
   const raw = new URL(request.url);
-  const url = new URL(raw.pathname + raw.search, publicOrigin(raw));
+  const origin = publicOrigin(raw);
+  if (raw.pathname === BASE_PATH) {
+    return new Response(null, { status: 301, headers: { ...CORS, location: `${origin}${BASE_PATH}/${raw.search}` } });
+  }
+  const inBase = raw.pathname.startsWith(`${BASE_PATH}/`);
+  // Route-relative view of the request: pathname without the base path, origin = API root.
+  const url = {
+    pathname: inBase ? raw.pathname.slice(BASE_PATH.length) : `/__outside__${raw.pathname}`,
+    searchParams: raw.searchParams,
+    origin: `${origin}${BASE_PATH}`,
+    fullPath: raw.pathname,
+  };
   const method = request.method.toUpperCase();
 
   if (method === "OPTIONS") return new Response(null, { status: 204, headers: CORS });
@@ -352,14 +366,10 @@ export async function handle(request) {
       });
     } else if (path === "/apis.json") {
       res = json(apisJson(url.origin));
-    } else if (path === "/robots.txt") {
-      res = new Response("User-agent: *\nAllow: /\n", { headers: baseHeaders("text/plain; charset=utf-8") });
-    } else if (path === "/favicon.ico") {
-      res = new Response(null, { status: 204, headers: baseHeaders("image/x-icon") });
     } else {
       res = route(url);
     }
-    if (!res) res = error(404, "not_found", `no route for ${url.pathname}; see ${url.origin}/ for the endpoint list`);
+    if (!res) res = error(404, "not_found", `no route for ${url.fullPath}; see ${url.origin}/ for the endpoint list`);
   } catch (err) {
     if (err instanceof HttpError) res = error(err.status, err.code, err.message);
     else {

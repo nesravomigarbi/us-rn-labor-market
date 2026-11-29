@@ -193,7 +193,7 @@ const occParam = q("occupation", "SOC code (29-1141) or alias: RN, NP, CRNA, CNM
 const typeParam = q("type", "Area type.", { type: "string", enum: ["metropolitan", "nonmetropolitan"] });
 const codePath = (description, example) => ({ name: "code", in: "path", required: true, description, schema: { type: "string" }, example });
 
-export function buildOpenApi(origin = "https://api.roundlyhq.com") {
+export function buildOpenApi(origin = "https://roundlyhq.com/data/api") {
   const spec = {
     openapi: "3.1.0",
     info: {

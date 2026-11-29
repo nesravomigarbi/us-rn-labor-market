@@ -21,7 +21,7 @@
   },
   "servers": [
     {
-      "url": "https://api.roundlyhq.com"
+      "url": "https://roundlyhq.com/data/api"
     }
   ],
   "security": [],

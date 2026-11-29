@@ -6,7 +6,7 @@ US registered nurse (RN) wages, employment and job outlook by state and metro ar
 |---|---|---|
 | JavaScript / TypeScript | npm | `npm install us-rn-labor-market` |
 | Python | PyPI | `pip install us-rn-labor-market` |
-| HTTP JSON API | Cloudflare Worker | `https://api.roundlyhq.com/v1` (free, no key, CORS) |
+| HTTP JSON API | Cloudflare Worker | `https://roundlyhq.com/data/api/v1` (free, no key, CORS) |
 
 Data: BLS OEWS May 2025 (U.S., 50 states, DC, 3 territories, 525 metro and nonmetro areas, full wage percentiles), Projections Central 2024-2034 state projections for six nursing occupations, BLS Employment Projections 2025-2035, RN employment by industry.
 
@@ -21,7 +21,7 @@ rn.rank_states("annual_median", limit=3)  # CA, HI, OR
 ```
 
 ```bash
-curl https://api.roundlyhq.com/v1/compare?states=CA,TX,NY
+curl https://roundlyhq.com/data/api/v1/compare?states=CA,TX,NY
 ```
 
 ## Layout

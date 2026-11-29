@@ -19,9 +19,11 @@ const ENDPOINTS = [
 ];
 
 export function docsPage(origin, meta) {
+  // origin is the API root, e.g. https://roundlyhq.com/data/api
+  const root = new URL(origin).pathname.replace(/\/$/, "");
   const rows = ENDPOINTS.map(([path, desc, example]) => {
     const href = example.startsWith("?") ? `${path}${example}` : example;
-    return `<tr><td><code>GET ${esc(path)}</code></td><td>${esc(desc)}</td><td><a href="${esc(href)}">${esc(href)}</a></td></tr>`;
+    return `<tr><td><code>GET ${esc(path)}</code></td><td>${esc(desc)}</td><td><a href="${esc(root + href)}">${esc(href)}</a></td></tr>`;
   }).join("\n");
   return `<!doctype html>
 <html lang="en">
@@ -31,7 +33,7 @@ export function docsPage(origin, meta) {
 <title>US RN Labor Market API: free nurse salary and job outlook data by state</title>
 <meta name="description" content="Free, keyless JSON API for US registered nurse wages, employment and job outlook by state and metro area, from BLS OEWS May 2025 and 2024-2034 state projections. HTTPS, CORS, OpenAPI 3.1.">
 <link rel="canonical" href="${esc(origin)}/">
-<link rel="service-desc" type="application/vnd.oai.openapi+json" href="/openapi.json">
+<link rel="service-desc" type="application/vnd.oai.openapi+json" href="${esc(root)}/openapi.json">
 <style>
   :root { color-scheme: light dark; --fg:#1b1f24; --muted:#59636e; --bg:#fff; --code:#f3f4f6; --line:#e5e7eb; --accent:#0b6bcb; }
   @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --muted:#9aa4af; --bg:#0d1117; --code:#161b22; --line:#30363d; --accent:#58a6ff; } }
@@ -78,7 +80,7 @@ ${rows}
 </tbody>
 </table>
 <p>Metrics for <code>sort</code> and <code>metric</code>: <code>annual_median</code>, <code>annual_mean</code>, <code>annual_p10</code>, <code>annual_p25</code>, <code>annual_p75</code>, <code>annual_p90</code>, <code>hourly_median</code>, <code>hourly_mean</code>, <code>employment</code>, <code>jobs_per_1000</code>, <code>location_quotient</code>, <code>rn_to_all_occupations_median_ratio</code>, <code>projected_change_pct</code>, <code>avg_annual_openings</code>, <code>openings_per_100</code> (the last four are state-only).</p>
-<p>Machine-readable: <a href="/openapi.json">/openapi.json</a> (OpenAPI 3.1), <a href="/.well-known/api-catalog">/.well-known/api-catalog</a> (RFC 9727), <a href="/apis.json">/apis.json</a>, <a href="/health">/health</a>.</p>
+<p>Base URL: <code>${esc(origin)}/v1</code>. Machine-readable: <a href="${esc(root)}/openapi.json">openapi.json</a> (OpenAPI 3.1), <a href="${esc(root)}/apis.json">apis.json</a>, <a href="${esc(root)}/.well-known/api-catalog">api-catalog</a> (RFC 9727 linkset), <a href="${esc(root)}/health">health</a>.</p>
 
 <h2>Data and sources</h2>
 <ul>
@@ -100,7 +102,7 @@ async function run() {
   const path = document.getElementById("path").value.trim();
   out.textContent = "Loading...";
   try {
-    const res = await fetch(path.startsWith("/") ? path : "/" + path);
+    const res = await fetch(${JSON.stringify(root)} + (path.startsWith("/") ? path : "/" + path));
     out.textContent = res.status + " " + res.statusText + "\\n\\n" + JSON.stringify(await res.json(), null, 2);
   } catch (e) { out.textContent = String(e); }
 }

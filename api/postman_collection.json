@@ -5,7 +5,7 @@
             "description": "RN employment, wages and 2024-34 projections for the U.S., states, DC and territories.",
             "item": [
                 {
-                    "id": "4b992fa7-5483-401b-abca-63b913024818",
+                    "id": "30cfc92e-d810-47d3-a92e-1c02c46bb6a5",
                     "name": "RN wages, employment and projections for every state",
                     "request": {
                         "name": "RN wages, employment and projections for every state",
@@ -70,7 +70,7 @@
                     },
                     "response": [
                         {
-                            "id": "d5dfebb1-7470-4e93-96a0-c2bbe38db025",
+                            "id": "033218ee-714a-4636-adc4-673694cc4923",
                             "name": "OK",
                             "originalRequest": {
                                 "url": {
@@ -156,12 +156,12 @@
                                     "value": "<string>"
                                 }
                             ],
-                            "body": "{\n  \"data\": [\n    {\n      \"code\": \"<string>\",\n      \"fips\": \"<string>\",\n      \"name\": \"<string>\",\n      \"type\": \"state\",\n      \"wages\": {\n        \"hourly\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"annual\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"mean_rse_pct\": \"<number,null>\"\n      },\n      \"flags\": [\n        \"wage_not_available\",\n        \"wage_not_available\"\n      ],\n      \"employment\": \"<integer,null>\",\n      \"employment_rse_pct\": \"<number,null>\",\n      \"jobs_per_1000\": \"<number,null>\",\n      \"location_quotient\": \"<number,null>\",\n      \"all_occupations_median\": {\n        \"annual\": \"<number,null>\",\n        \"hourly\": \"<number,null>\"\n      },\n      \"rn_to_all_occupations_median_ratio\": \"<number,null>\",\n      \"projections_2024_2034\": {\n        \"employment_2024\": \"<integer,null>\",\n        \"employment_2034\": \"<integer,null>\",\n        \"employment_change\": \"<integer,null>\",\n        \"employment_change_pct\": \"<number,null>\",\n        \"avg_annual_openings\": \"<integer,null>\",\n        \"annual_openings_per_100_employed\": \"<number,null>\"\n      }\n    },\n    {\n      \"code\": \"<string>\",\n      \"fips\": \"<string>\",\n      \"name\": \"<string>\",\n      \"type\": \"territory\",\n      \"wages\": {\n        \"hourly\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"annual\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"mean_rse_pct\": \"<number,null>\"\n      },\n      \"flags\": [\n        \"employment_not_available\",\n        \"wage_not_available\"\n      ],\n      \"employment\": \"<integer,null>\",\n      \"employment_rse_pct\": \"<number,null>\",\n      \"jobs_per_1000\": \"<number,null>\",\n      \"location_quotient\": \"<number,null>\",\n      \"all_occupations_median\": {\n        \"annual\": \"<number,null>\",\n        \"hourly\": \"<number,null>\"\n      },\n      \"rn_to_all_occupations_median_ratio\": \"<number,null>\",\n      \"projections_2024_2034\": null\n    }\n  ],\n  \"meta\": {\n    \"attribution\": {\n      \"dataset\": \"<string>\",\n      \"dataset_version\": \"<string>\",\n      \"doi\": \"<uri>\",\n      \"license\": \"<string>\",\n      \"sources\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"checked_on\": \"<date>\",\n      \"docs\": \"<uri>\"\n    },\n    \"count\": \"<integer>\",\n    \"total\": \"<integer>\",\n    \"limit\": \"<integer>\",\n    \"offset\": \"<integer>\",\n    \"metric\": \"<string>\"\n  }\n}",
+                            "body": "{\n  \"data\": [\n    {\n      \"code\": \"<string>\",\n      \"fips\": \"<string>\",\n      \"name\": \"<string>\",\n      \"type\": \"national\",\n      \"wages\": {\n        \"hourly\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"annual\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"mean_rse_pct\": \"<number,null>\"\n      },\n      \"flags\": [\n        \"employment_not_available\",\n        \"wage_not_available\"\n      ],\n      \"employment\": \"<integer,null>\",\n      \"employment_rse_pct\": \"<number,null>\",\n      \"jobs_per_1000\": \"<number,null>\",\n      \"location_quotient\": \"<number,null>\",\n      \"all_occupations_median\": {\n        \"annual\": \"<number,null>\",\n        \"hourly\": \"<number,null>\"\n      },\n      \"rn_to_all_occupations_median_ratio\": \"<number,null>\",\n      \"projections_2024_2034\": null\n    },\n    {\n      \"code\": \"<string>\",\n      \"fips\": \"<string>\",\n      \"name\": \"<string>\",\n      \"type\": \"territory\",\n      \"wages\": {\n        \"hourly\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"annual\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"mean_rse_pct\": \"<number,null>\"\n      },\n      \"flags\": [\n        \"wage_not_available\",\n        \"employment_not_available\"\n      ],\n      \"employment\": \"<integer,null>\",\n      \"employment_rse_pct\": \"<number,null>\",\n      \"jobs_per_1000\": \"<number,null>\",\n      \"location_quotient\": \"<number,null>\",\n      \"all_occupations_median\": {\n        \"annual\": \"<number,null>\",\n        \"hourly\": \"<number,null>\"\n      },\n      \"rn_to_all_occupations_median_ratio\": \"<number,null>\",\n      \"projections_2024_2034\": {\n        \"employment_2024\": \"<integer,null>\",\n        \"employment_2034\": \"<integer,null>\",\n        \"employment_change\": \"<integer,null>\",\n        \"employment_change_pct\": \"<number,null>\",\n        \"avg_annual_openings\": \"<integer,null>\",\n        \"annual_openings_per_100_employed\": \"<number,null>\"\n      }\n    }\n  ],\n  \"meta\": {\n    \"attribution\": {\n      \"dataset\": \"<string>\",\n      \"dataset_version\": \"<string>\",\n      \"doi\": \"<uri>\",\n      \"license\": \"<string>\",\n      \"sources\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"checked_on\": \"<date>\",\n      \"docs\": \"<uri>\"\n    },\n    \"count\": \"<integer>\",\n    \"total\": \"<integer>\",\n    \"limit\": \"<integer>\",\n    \"offset\": \"<integer>\",\n    \"metric\": \"<string>\"\n  }\n}",
                             "cookie": [],
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "e4d1f919-2707-41ed-b149-dcdb7bb7eb21",
+                            "id": "34e420c0-a9f0-4a70-8d38-30fbfd9df252",
                             "name": "Invalid parameter",
                             "originalRequest": {
                                 "url": {
@@ -240,7 +240,7 @@
                     }
                 },
                 {
-                    "id": "1b020b35-65fc-48b7-a0b7-d6eaa50c45da",
+                    "id": "2f7f31a5-012b-45ae-a582-f2325a142401",
                     "name": "One state (or US) by postal code, FIPS or name",
                     "request": {
                         "name": "One state (or US) by postal code, FIPS or name",
@@ -280,7 +280,7 @@
                     },
                     "response": [
                         {
-                            "id": "c8765a8a-27af-4349-9149-3731c5dac7a2",
+                            "id": "9cf808b4-be37-492e-b3b7-c7f36be0cc4c",
                             "name": "OK",
                             "originalRequest": {
                                 "url": {
@@ -330,12 +330,12 @@
                                     "value": "<string>"
                                 }
                             ],
-                            "body": "{\n  \"data\": {\n    \"code\": \"<string>\",\n    \"fips\": \"<string>\",\n    \"name\": \"<string>\",\n    \"type\": \"national\",\n    \"wages\": {\n      \"hourly\": {\n        \"mean\": \"<number,null>\",\n        \"p10\": \"<number,null>\",\n        \"p25\": \"<number,null>\",\n        \"median\": \"<number,null>\",\n        \"p75\": \"<number,null>\",\n        \"p90\": \"<number,null>\"\n      },\n      \"annual\": {\n        \"mean\": \"<number,null>\",\n        \"p10\": \"<number,null>\",\n        \"p25\": \"<number,null>\",\n        \"median\": \"<number,null>\",\n        \"p75\": \"<number,null>\",\n        \"p90\": \"<number,null>\"\n      },\n      \"mean_rse_pct\": \"<number,null>\"\n    },\n    \"flags\": [\n      \"wage_not_available\",\n      \"wage_not_available\"\n    ],\n    \"employment\": \"<integer,null>\",\n    \"employment_rse_pct\": \"<number,null>\",\n    \"jobs_per_1000\": \"<number,null>\",\n    \"location_quotient\": \"<number,null>\",\n    \"all_occupations_median\": {\n      \"annual\": \"<number,null>\",\n      \"hourly\": \"<number,null>\"\n    },\n    \"rn_to_all_occupations_median_ratio\": \"<number,null>\",\n    \"projections_2024_2034\": {\n      \"employment_2024\": \"<integer,null>\",\n      \"employment_2034\": \"<integer,null>\",\n      \"employment_change\": \"<integer,null>\",\n      \"employment_change_pct\": \"<number,null>\",\n      \"avg_annual_openings\": \"<integer,null>\",\n      \"annual_openings_per_100_employed\": \"<number,null>\"\n    }\n  },\n  \"meta\": {\n    \"attribution\": {\n      \"dataset\": \"<string>\",\n      \"dataset_version\": \"<string>\",\n      \"doi\": \"<uri>\",\n      \"license\": \"<string>\",\n      \"sources\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"checked_on\": \"<date>\",\n      \"docs\": \"<uri>\"\n    },\n    \"count\": \"<integer>\",\n    \"total\": \"<integer>\",\n    \"limit\": \"<integer>\",\n    \"offset\": \"<integer>\",\n    \"metric\": \"<string>\"\n  }\n}",
+                            "body": "{\n  \"data\": {\n    \"code\": \"<string>\",\n    \"fips\": \"<string>\",\n    \"name\": \"<string>\",\n    \"type\": \"state\",\n    \"wages\": {\n      \"hourly\": {\n        \"mean\": \"<number,null>\",\n        \"p10\": \"<number,null>\",\n        \"p25\": \"<number,null>\",\n        \"median\": \"<number,null>\",\n        \"p75\": \"<number,null>\",\n        \"p90\": \"<number,null>\"\n      },\n      \"annual\": {\n        \"mean\": \"<number,null>\",\n        \"p10\": \"<number,null>\",\n        \"p25\": \"<number,null>\",\n        \"median\": \"<number,null>\",\n        \"p75\": \"<number,null>\",\n        \"p90\": \"<number,null>\"\n      },\n      \"mean_rse_pct\": \"<number,null>\"\n    },\n    \"flags\": [\n      \"wage_not_available\",\n      \"wage_not_available\"\n    ],\n    \"employment\": \"<integer,null>\",\n    \"employment_rse_pct\": \"<number,null>\",\n    \"jobs_per_1000\": \"<number,null>\",\n    \"location_quotient\": \"<number,null>\",\n    \"all_occupations_median\": {\n      \"annual\": \"<number,null>\",\n      \"hourly\": \"<number,null>\"\n    },\n    \"rn_to_all_occupations_median_ratio\": \"<number,null>\",\n    \"projections_2024_2034\": null\n  },\n  \"meta\": {\n    \"attribution\": {\n      \"dataset\": \"<string>\",\n      \"dataset_version\": \"<string>\",\n      \"doi\": \"<uri>\",\n      \"license\": \"<string>\",\n      \"sources\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"checked_on\": \"<date>\",\n      \"docs\": \"<uri>\"\n    },\n    \"count\": \"<integer>\",\n    \"total\": \"<integer>\",\n    \"limit\": \"<integer>\",\n    \"offset\": \"<integer>\",\n    \"metric\": \"<string>\"\n  }\n}",
                             "cookie": [],
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "4d06f92c-448d-49d5-928c-e5dcbb0e3f09",
+                            "id": "2643657d-34bf-4d51-b21a-514689698503",
                             "name": "Invalid parameter",
                             "originalRequest": {
                                 "url": {
@@ -372,7 +372,7 @@
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "d2ba1005-7f81-4b2f-9785-200d7601656d",
+                            "id": "6a16e8de-7866-48f7-ac82-572eddfa2e2d",
                             "name": "Unknown state, metro area or occupation",
                             "originalRequest": {
                                 "url": {
@@ -421,7 +421,7 @@
             "description": "RN employment and wages for 388 metropolitan and 137 nonmetropolitan areas.",
             "item": [
                 {
-                    "id": "b19d8646-4640-4f14-81e8-6bee9131632e",
+                    "id": "14064687-426e-4a0c-b7b2-5a617a6a1aaf",
                     "name": "Metro and nonmetro areas in a state (including cross-state metros)",
                     "request": {
                         "name": "Metro and nonmetro areas in a state (including cross-state metros)",
@@ -444,7 +444,7 @@
                                         "type": "text/plain"
                                     },
                                     "key": "type",
-                                    "value": "nonmetropolitan"
+                                    "value": "metropolitan"
                                 },
                                 {
                                     "disabled": false,
@@ -490,7 +490,7 @@
                     },
                     "response": [
                         {
-                            "id": "891e7cdb-5208-41fd-ad00-1cfe824cb35c",
+                            "id": "6ec7d134-1781-4b1f-9b8e-f3b3c278aa88",
                             "name": "OK",
                             "originalRequest": {
                                 "url": {
@@ -511,7 +511,7 @@
                                                 "type": "text/plain"
                                             },
                                             "key": "type",
-                                            "value": "nonmetropolitan"
+                                            "value": "metropolitan"
                                         },
                                         {
                                             "disabled": false,
@@ -569,12 +569,12 @@
                                     "value": "<string>"
                                 }
                             ],
-                            "body": "{\n  \"data\": [\n    {\n      \"code\": \"<string>\",\n      \"name\": \"<string>\",\n      \"type\": \"metropolitan\",\n      \"primary_state\": \"<string>\",\n      \"states\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"wages\": {\n        \"hourly\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"annual\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"mean_rse_pct\": \"<number,null>\"\n      },\n      \"flags\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"employment\": \"<integer,null>\",\n      \"employment_rse_pct\": \"<number,null>\",\n      \"jobs_per_1000\": \"<number,null>\",\n      \"location_quotient\": \"<number,null>\"\n    },\n    {\n      \"code\": \"<string>\",\n      \"name\": \"<string>\",\n      \"type\": \"metropolitan\",\n      \"primary_state\": \"<string>\",\n      \"states\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"wages\": {\n        \"hourly\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"annual\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"mean_rse_pct\": \"<number,null>\"\n      },\n      \"flags\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"employment\": \"<integer,null>\",\n      \"employment_rse_pct\": \"<number,null>\",\n      \"jobs_per_1000\": \"<number,null>\",\n      \"location_quotient\": \"<number,null>\"\n    }\n  ],\n  \"meta\": {\n    \"attribution\": {\n      \"dataset\": \"<string>\",\n      \"dataset_version\": \"<string>\",\n      \"doi\": \"<uri>\",\n      \"license\": \"<string>\",\n      \"sources\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"checked_on\": \"<date>\",\n      \"docs\": \"<uri>\"\n    },\n    \"count\": \"<integer>\",\n    \"total\": \"<integer>\",\n    \"limit\": \"<integer>\",\n    \"offset\": \"<integer>\",\n    \"metric\": \"<string>\"\n  }\n}",
+                            "body": "{\n  \"data\": [\n    {\n      \"code\": \"<string>\",\n      \"name\": \"<string>\",\n      \"type\": \"nonmetropolitan\",\n      \"primary_state\": \"<string>\",\n      \"states\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"wages\": {\n        \"hourly\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"annual\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"mean_rse_pct\": \"<number,null>\"\n      },\n      \"flags\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"employment\": \"<integer,null>\",\n      \"employment_rse_pct\": \"<number,null>\",\n      \"jobs_per_1000\": \"<number,null>\",\n      \"location_quotient\": \"<number,null>\"\n    },\n    {\n      \"code\": \"<string>\",\n      \"name\": \"<string>\",\n      \"type\": \"metropolitan\",\n      \"primary_state\": \"<string>\",\n      \"states\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"wages\": {\n        \"hourly\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"annual\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"mean_rse_pct\": \"<number,null>\"\n      },\n      \"flags\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"employment\": \"<integer,null>\",\n      \"employment_rse_pct\": \"<number,null>\",\n      \"jobs_per_1000\": \"<number,null>\",\n      \"location_quotient\": \"<number,null>\"\n    }\n  ],\n  \"meta\": {\n    \"attribution\": {\n      \"dataset\": \"<string>\",\n      \"dataset_version\": \"<string>\",\n      \"doi\": \"<uri>\",\n      \"license\": \"<string>\",\n      \"sources\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"checked_on\": \"<date>\",\n      \"docs\": \"<uri>\"\n    },\n    \"count\": \"<integer>\",\n    \"total\": \"<integer>\",\n    \"limit\": \"<integer>\",\n    \"offset\": \"<integer>\",\n    \"metric\": \"<string>\"\n  }\n}",
                             "cookie": [],
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "1ca8a0cc-1025-42a1-ad56-b6be4cec5c8f",
+                            "id": "40000be0-8145-4638-b871-60e9fe481a52",
                             "name": "Invalid parameter",
                             "originalRequest": {
                                 "url": {
@@ -595,7 +595,7 @@
                                                 "type": "text/plain"
                                             },
                                             "key": "type",
-                                            "value": "nonmetropolitan"
+                                            "value": "metropolitan"
                                         },
                                         {
                                             "disabled": false,
@@ -640,7 +640,7 @@
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "dc732cb5-ad59-4c45-a43e-abb014ac15de",
+                            "id": "a7a0b8d4-84ce-41f0-9c5d-a6a8db549981",
                             "name": "Unknown state, metro area or occupation",
                             "originalRequest": {
                                 "url": {
@@ -661,7 +661,7 @@
                                                 "type": "text/plain"
                                             },
                                             "key": "type",
-                                            "value": "nonmetropolitan"
+                                            "value": "metropolitan"
                                         },
                                         {
                                             "disabled": false,
@@ -712,7 +712,7 @@
                     }
                 },
                 {
-                    "id": "9a0f2f9d-7f79-46b3-baee-93ba2d7d8873",
+                    "id": "bd3fa9b3-4bf3-40d2-bfe1-dd4a10cc50ce",
                     "name": "Metro and nonmetro areas, paginated",
                     "request": {
                         "name": "Metro and nonmetro areas, paginated",
@@ -742,7 +742,7 @@
                                         "type": "text/plain"
                                     },
                                     "key": "type",
-                                    "value": "nonmetropolitan"
+                                    "value": "metropolitan"
                                 },
                                 {
                                     "disabled": false,
@@ -804,7 +804,7 @@
                     },
                     "response": [
                         {
-                            "id": "35b02a16-87d8-4113-be40-dc614ab97d0c",
+                            "id": "8351c899-bfd1-4811-840f-7da24e97f9ef",
                             "name": "OK",
                             "originalRequest": {
                                 "url": {
@@ -832,7 +832,7 @@
                                                 "type": "text/plain"
                                             },
                                             "key": "type",
-                                            "value": "nonmetropolitan"
+                                            "value": "metropolitan"
                                         },
                                         {
                                             "disabled": false,
@@ -917,12 +917,12 @@
                                     "value": "<string>"
                                 }
                             ],
-                            "body": "{\n  \"data\": [\n    {\n      \"code\": \"<string>\",\n      \"name\": \"<string>\",\n      \"type\": \"metropolitan\",\n      \"primary_state\": \"<string>\",\n      \"states\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"wages\": {\n        \"hourly\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"annual\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"mean_rse_pct\": \"<number,null>\"\n      },\n      \"flags\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"employment\": \"<integer,null>\",\n      \"employment_rse_pct\": \"<number,null>\",\n      \"jobs_per_1000\": \"<number,null>\",\n      \"location_quotient\": \"<number,null>\"\n    },\n    {\n      \"code\": \"<string>\",\n      \"name\": \"<string>\",\n      \"type\": \"metropolitan\",\n      \"primary_state\": \"<string>\",\n      \"states\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"wages\": {\n        \"hourly\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"annual\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"mean_rse_pct\": \"<number,null>\"\n      },\n      \"flags\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"employment\": \"<integer,null>\",\n      \"employment_rse_pct\": \"<number,null>\",\n      \"jobs_per_1000\": \"<number,null>\",\n      \"location_quotient\": \"<number,null>\"\n    }\n  ],\n  \"meta\": {\n    \"attribution\": {\n      \"dataset\": \"<string>\",\n      \"dataset_version\": \"<string>\",\n      \"doi\": \"<uri>\",\n      \"license\": \"<string>\",\n      \"sources\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"checked_on\": \"<date>\",\n      \"docs\": \"<uri>\"\n    },\n    \"count\": \"<integer>\",\n    \"total\": \"<integer>\",\n    \"limit\": \"<integer>\",\n    \"offset\": \"<integer>\",\n    \"metric\": \"<string>\"\n  }\n}",
+                            "body": "{\n  \"data\": [\n    {\n      \"code\": \"<string>\",\n      \"name\": \"<string>\",\n      \"type\": \"nonmetropolitan\",\n      \"primary_state\": \"<string>\",\n      \"states\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"wages\": {\n        \"hourly\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"annual\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"mean_rse_pct\": \"<number,null>\"\n      },\n      \"flags\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"employment\": \"<integer,null>\",\n      \"employment_rse_pct\": \"<number,null>\",\n      \"jobs_per_1000\": \"<number,null>\",\n      \"location_quotient\": \"<number,null>\"\n    },\n    {\n      \"code\": \"<string>\",\n      \"name\": \"<string>\",\n      \"type\": \"metropolitan\",\n      \"primary_state\": \"<string>\",\n      \"states\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"wages\": {\n        \"hourly\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"annual\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"mean_rse_pct\": \"<number,null>\"\n      },\n      \"flags\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"employment\": \"<integer,null>\",\n      \"employment_rse_pct\": \"<number,null>\",\n      \"jobs_per_1000\": \"<number,null>\",\n      \"location_quotient\": \"<number,null>\"\n    }\n  ],\n  \"meta\": {\n    \"attribution\": {\n      \"dataset\": \"<string>\",\n      \"dataset_version\": \"<string>\",\n      \"doi\": \"<uri>\",\n      \"license\": \"<string>\",\n      \"sources\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"checked_on\": \"<date>\",\n      \"docs\": \"<uri>\"\n    },\n    \"count\": \"<integer>\",\n    \"total\": \"<integer>\",\n    \"limit\": \"<integer>\",\n    \"offset\": \"<integer>\",\n    \"metric\": \"<string>\"\n  }\n}",
                             "cookie": [],
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "73b22b75-ab68-409f-a17d-a46ea7b5aab8",
+                            "id": "c5eac512-6f13-45fb-b46c-75cab7a1f92e",
                             "name": "Invalid parameter",
                             "originalRequest": {
                                 "url": {
@@ -950,7 +950,7 @@
                                                 "type": "text/plain"
                                             },
                                             "key": "type",
-                                            "value": "nonmetropolitan"
+                                            "value": "metropolitan"
                                         },
                                         {
                                             "disabled": false,
@@ -1022,7 +1022,7 @@
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "b692e7a0-3a3a-4ef4-a341-c58b841ec0a6",
+                            "id": "93759027-78b2-44e6-9a3f-79b331d5b4e3",
                             "name": "Unknown state, metro area or occupation",
                             "originalRequest": {
                                 "url": {
@@ -1050,7 +1050,7 @@
                                                 "type": "text/plain"
                                             },
                                             "key": "type",
-                                            "value": "nonmetropolitan"
+                                            "value": "metropolitan"
                                         },
                                         {
                                             "disabled": false,
@@ -1128,7 +1128,7 @@
                     }
                 },
                 {
-                    "id": "aa2deca9-897e-46ce-8366-1f18efe9f53b",
+                    "id": "7049479f-6c66-4d12-ac0b-ece835338516",
                     "name": "One metro or nonmetro area by OEWS area code",
                     "request": {
                         "name": "One metro or nonmetro area by OEWS area code",
@@ -1168,7 +1168,7 @@
                     },
                     "response": [
                         {
-                            "id": "5239b512-2971-4ed4-af3f-d8efec57de2e",
+                            "id": "6f397ae0-4f7e-4927-8e6d-4c7d714986f2",
                             "name": "OK",
                             "originalRequest": {
                                 "url": {
@@ -1218,12 +1218,12 @@
                                     "value": "<string>"
                                 }
                             ],
-                            "body": "{\n  \"data\": {\n    \"code\": \"<string>\",\n    \"name\": \"<string>\",\n    \"type\": \"metropolitan\",\n    \"primary_state\": \"<string>\",\n    \"states\": [\n      \"<string>\",\n      \"<string>\"\n    ],\n    \"wages\": {\n      \"hourly\": {\n        \"mean\": \"<number,null>\",\n        \"p10\": \"<number,null>\",\n        \"p25\": \"<number,null>\",\n        \"median\": \"<number,null>\",\n        \"p75\": \"<number,null>\",\n        \"p90\": \"<number,null>\"\n      },\n      \"annual\": {\n        \"mean\": \"<number,null>\",\n        \"p10\": \"<number,null>\",\n        \"p25\": \"<number,null>\",\n        \"median\": \"<number,null>\",\n        \"p75\": \"<number,null>\",\n        \"p90\": \"<number,null>\"\n      },\n      \"mean_rse_pct\": \"<number,null>\"\n    },\n    \"flags\": [\n      \"<string>\",\n      \"<string>\"\n    ],\n    \"employment\": \"<integer,null>\",\n    \"employment_rse_pct\": \"<number,null>\",\n    \"jobs_per_1000\": \"<number,null>\",\n    \"location_quotient\": \"<number,null>\"\n  },\n  \"meta\": {\n    \"attribution\": {\n      \"dataset\": \"<string>\",\n      \"dataset_version\": \"<string>\",\n      \"doi\": \"<uri>\",\n      \"license\": \"<string>\",\n      \"sources\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"checked_on\": \"<date>\",\n      \"docs\": \"<uri>\"\n    },\n    \"count\": \"<integer>\",\n    \"total\": \"<integer>\",\n    \"limit\": \"<integer>\",\n    \"offset\": \"<integer>\",\n    \"metric\": \"<string>\"\n  }\n}",
+                            "body": "{\n  \"data\": {\n    \"code\": \"<string>\",\n    \"name\": \"<string>\",\n    \"type\": \"nonmetropolitan\",\n    \"primary_state\": \"<string>\",\n    \"states\": [\n      \"<string>\",\n      \"<string>\"\n    ],\n    \"wages\": {\n      \"hourly\": {\n        \"mean\": \"<number,null>\",\n        \"p10\": \"<number,null>\",\n        \"p25\": \"<number,null>\",\n        \"median\": \"<number,null>\",\n        \"p75\": \"<number,null>\",\n        \"p90\": \"<number,null>\"\n      },\n      \"annual\": {\n        \"mean\": \"<number,null>\",\n        \"p10\": \"<number,null>\",\n        \"p25\": \"<number,null>\",\n        \"median\": \"<number,null>\",\n        \"p75\": \"<number,null>\",\n        \"p90\": \"<number,null>\"\n      },\n      \"mean_rse_pct\": \"<number,null>\"\n    },\n    \"flags\": [\n      \"<string>\",\n      \"<string>\"\n    ],\n    \"employment\": \"<integer,null>\",\n    \"employment_rse_pct\": \"<number,null>\",\n    \"jobs_per_1000\": \"<number,null>\",\n    \"location_quotient\": \"<number,null>\"\n  },\n  \"meta\": {\n    \"attribution\": {\n      \"dataset\": \"<string>\",\n      \"dataset_version\": \"<string>\",\n      \"doi\": \"<uri>\",\n      \"license\": \"<string>\",\n      \"sources\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"checked_on\": \"<date>\",\n      \"docs\": \"<uri>\"\n    },\n    \"count\": \"<integer>\",\n    \"total\": \"<integer>\",\n    \"limit\": \"<integer>\",\n    \"offset\": \"<integer>\",\n    \"metric\": \"<string>\"\n  }\n}",
                             "cookie": [],
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "95c1fcfc-e3c0-48bd-a985-825fb8d756cf",
+                            "id": "73e94735-8f2c-485e-81f5-660aa16531d9",
                             "name": "Invalid parameter",
                             "originalRequest": {
                                 "url": {
@@ -1260,7 +1260,7 @@
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "fe5a6178-fe22-4b31-8d18-fe769a91844e",
+                            "id": "3ebc3d13-c37a-4a66-b448-d383bb2478f8",
                             "name": "Unknown state, metro area or occupation",
                             "originalRequest": {
                                 "url": {
@@ -1309,7 +1309,7 @@
             "description": "Projections Central 2024-2034 state projections for six nursing occupations.",
             "item": [
                 {
-                    "id": "142dd4d3-2d02-4155-88ff-c945b9e82390",
+                    "id": "bd3561fa-8105-4139-b628-d1a03a8c3b54",
                     "name": "2024-2034 projections for nursing occupations in a state",
                     "request": {
                         "name": "2024-2034 projections for nursing occupations in a state",
@@ -1360,7 +1360,7 @@
                     },
                     "response": [
                         {
-                            "id": "4f3d814c-b725-489b-9789-80d94896502a",
+                            "id": "dacaeff3-3fc9-4722-b111-71ffc183d600",
                             "name": "OK",
                             "originalRequest": {
                                 "url": {
@@ -1426,7 +1426,7 @@
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "1b831861-df2b-4a3f-bbb8-6712e2a6abad",
+                            "id": "ef9dbda7-a0c0-4e66-8409-ff16547cecab",
                             "name": "Invalid parameter",
                             "originalRequest": {
                                 "url": {
@@ -1474,7 +1474,7 @@
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "694c2bd6-67c8-4390-a5b7-f19f139f12b4",
+                            "id": "11f6773d-2112-4a2b-8ace-096f30b33cd7",
                             "name": "Unknown state, metro area or occupation",
                             "originalRequest": {
                                 "url": {
@@ -1528,7 +1528,7 @@
                     }
                 },
                 {
-                    "id": "771a95af-d0b4-4e2a-bcc2-97f7a5e56446",
+                    "id": "7e56fe9f-e476-4129-a765-86f6bb754a84",
                     "name": "2024-2034 state projections (RN, NP, CRNA, CNM, LPN/LVN, CNA)",
                     "request": {
                         "name": "2024-2034 state projections (RN, NP, CRNA, CNM, LPN/LVN, CNA)",
@@ -1575,7 +1575,7 @@
                     },
                     "response": [
                         {
-                            "id": "12781090-4abb-479e-b355-bef8364ed9ab",
+                            "id": "804c94b6-4c3e-474e-8d53-2aaaf34bd551",
                             "name": "OK",
                             "originalRequest": {
                                 "url": {
@@ -1648,7 +1648,7 @@
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "fc90c92b-391c-46ac-bae3-76b253490cbc",
+                            "id": "04142e14-81a6-44d5-9e6a-f6203cad2335",
                             "name": "Invalid parameter",
                             "originalRequest": {
                                 "url": {
@@ -1703,7 +1703,7 @@
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "4f7b4a7d-54b3-4903-a055-0a20ed95ec4b",
+                            "id": "ec5ba997-bd2f-49a2-954b-e38136e6c85c",
                             "name": "Unknown state, metro area or occupation",
                             "originalRequest": {
                                 "url": {
@@ -1770,7 +1770,7 @@
             "description": "National OEWS wages and BLS 2025-2035 outlook for nursing occupations.",
             "item": [
                 {
-                    "id": "ac374f82-2c98-451a-aaac-bd76f72185e4",
+                    "id": "e7f5ee7f-0ded-4cee-8b3b-f0a3c4203e63",
                     "name": "National wages and BLS 2025-2035 outlook for six nursing occupations",
                     "request": {
                         "name": "National wages and BLS 2025-2035 outlook for six nursing occupations",
@@ -1798,7 +1798,7 @@
                     },
                     "response": [
                         {
-                            "id": "14ce041f-6291-4588-9bad-62a0dfb8fcaa",
+                            "id": "440008ff-413e-4976-a4ec-8eac00461473",
                             "name": "OK",
                             "originalRequest": {
                                 "url": {
@@ -1847,12 +1847,12 @@
                                     "value": "<string>"
                                 }
                             ],
-                            "body": "{\n  \"data\": [\n    {\n      \"code\": \"<string>\",\n      \"title\": \"<string>\",\n      \"aliases\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"oews_may2025\": {\n        \"sed_7a_\": \"<number,null>\"\n      },\n      \"projections_2025_2035\": {}\n    },\n    {\n      \"code\": \"<string>\",\n      \"title\": \"<string>\",\n      \"aliases\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"oews_may2025\": {\n        \"quis_ad\": \"<number,null>\",\n        \"ex_\": \"<number,null>\"\n      },\n      \"projections_2025_2035\": {}\n    }\n  ],\n  \"meta\": {\n    \"attribution\": {\n      \"dataset\": \"<string>\",\n      \"dataset_version\": \"<string>\",\n      \"doi\": \"<uri>\",\n      \"license\": \"<string>\",\n      \"sources\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"checked_on\": \"<date>\",\n      \"docs\": \"<uri>\"\n    },\n    \"count\": \"<integer>\",\n    \"total\": \"<integer>\",\n    \"limit\": \"<integer>\",\n    \"offset\": \"<integer>\",\n    \"metric\": \"<string>\"\n  }\n}",
+                            "body": "{\n  \"data\": [\n    {\n      \"code\": \"<string>\",\n      \"title\": \"<string>\",\n      \"aliases\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"oews_may2025\": {\n        \"ut6\": \"<number,null>\",\n        \"amet3f2\": \"<number,null>\"\n      },\n      \"projections_2025_2035\": {}\n    },\n    {\n      \"code\": \"<string>\",\n      \"title\": \"<string>\",\n      \"aliases\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"oews_may2025\": {\n        \"reprehenderit_dd\": \"<number,null>\"\n      },\n      \"projections_2025_2035\": {}\n    }\n  ],\n  \"meta\": {\n    \"attribution\": {\n      \"dataset\": \"<string>\",\n      \"dataset_version\": \"<string>\",\n      \"doi\": \"<uri>\",\n      \"license\": \"<string>\",\n      \"sources\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"checked_on\": \"<date>\",\n      \"docs\": \"<uri>\"\n    },\n    \"count\": \"<integer>\",\n    \"total\": \"<integer>\",\n    \"limit\": \"<integer>\",\n    \"offset\": \"<integer>\",\n    \"metric\": \"<string>\"\n  }\n}",
                             "cookie": [],
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "51508edb-4e2e-4676-9d7e-890da92ca6ce",
+                            "id": "39948479-cf7f-44f8-bd7b-e88b8a720425",
                             "name": "Invalid parameter",
                             "originalRequest": {
                                 "url": {
@@ -1894,7 +1894,7 @@
                     }
                 },
                 {
-                    "id": "99b6d0e9-c6d1-4fbb-864b-101942203821",
+                    "id": "8230d93c-2cb0-4aea-9c8c-8fca6d3967ee",
                     "name": "One occupation by SOC code or alias",
                     "request": {
                         "name": "One occupation by SOC code or alias",
@@ -1934,7 +1934,7 @@
                     },
                     "response": [
                         {
-                            "id": "d59fd290-4db7-4901-8cca-8e80ccfdc741",
+                            "id": "4ed3b075-9f9c-41ef-a939-0c9f9d9363d6",
                             "name": "OK",
                             "originalRequest": {
                                 "url": {
@@ -1984,12 +1984,12 @@
                                     "value": "<string>"
                                 }
                             ],
-                            "body": "{\n  \"data\": {\n    \"code\": \"<string>\",\n    \"title\": \"<string>\",\n    \"aliases\": [\n      \"<string>\",\n      \"<string>\"\n    ],\n    \"oews_may2025\": {\n      \"est12\": \"<number,null>\"\n    },\n    \"projections_2025_2035\": {}\n  },\n  \"meta\": {\n    \"attribution\": {\n      \"dataset\": \"<string>\",\n      \"dataset_version\": \"<string>\",\n      \"doi\": \"<uri>\",\n      \"license\": \"<string>\",\n      \"sources\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"checked_on\": \"<date>\",\n      \"docs\": \"<uri>\"\n    },\n    \"count\": \"<integer>\",\n    \"total\": \"<integer>\",\n    \"limit\": \"<integer>\",\n    \"offset\": \"<integer>\",\n    \"metric\": \"<string>\"\n  }\n}",
+                            "body": "{\n  \"data\": {\n    \"code\": \"<string>\",\n    \"title\": \"<string>\",\n    \"aliases\": [\n      \"<string>\",\n      \"<string>\"\n    ],\n    \"oews_may2025\": {\n      \"do_4d\": \"<number,null>\"\n    },\n    \"projections_2025_2035\": {}\n  },\n  \"meta\": {\n    \"attribution\": {\n      \"dataset\": \"<string>\",\n      \"dataset_version\": \"<string>\",\n      \"doi\": \"<uri>\",\n      \"license\": \"<string>\",\n      \"sources\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"checked_on\": \"<date>\",\n      \"docs\": \"<uri>\"\n    },\n    \"count\": \"<integer>\",\n    \"total\": \"<integer>\",\n    \"limit\": \"<integer>\",\n    \"offset\": \"<integer>\",\n    \"metric\": \"<string>\"\n  }\n}",
                             "cookie": [],
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "33be1c76-267b-46bf-82b8-0f560c47fa85",
+                            "id": "084c227f-9bf8-4720-a02e-21fa333f22a7",
                             "name": "Invalid parameter",
                             "originalRequest": {
                                 "url": {
@@ -2026,7 +2026,7 @@
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "80c66db3-54d0-4d09-aa67-b7ef42ca283b",
+                            "id": "b7ef2b47-3cf6-4169-9d02-3b637e27e389",
                             "name": "Unknown state, metro area or occupation",
                             "originalRequest": {
                                 "url": {
@@ -2075,7 +2075,7 @@
             "description": "National RN employment and wages by NAICS industry.",
             "item": [
                 {
-                    "id": "0085bb94-ec54-4303-8be6-d0571e745f73",
+                    "id": "dfd4cc9e-0e9c-416c-9a3a-dc61c2cee018",
                     "name": "National RN employment and wages by industry",
                     "request": {
                         "name": "National RN employment and wages by industry",
@@ -2096,7 +2096,7 @@
                                         "type": "text/plain"
                                     },
                                     "key": "level",
-                                    "value": "sector"
+                                    "value": "4-digit"
                                 }
                             ],
                             "variable": []
@@ -2113,7 +2113,7 @@
                     },
                     "response": [
                         {
-                            "id": "2bb3132f-ed0b-40ce-94a9-c28dc7eaee91",
+                            "id": "f656f4c5-41e0-4553-88b6-f76fcb631672",
                             "name": "OK",
                             "originalRequest": {
                                 "url": {
@@ -2132,7 +2132,7 @@
                                                 "type": "text/plain"
                                             },
                                             "key": "level",
-                                            "value": "sector"
+                                            "value": "4-digit"
                                         }
                                     ],
                                     "variable": []
@@ -2172,12 +2172,12 @@
                                     "value": "<string>"
                                 }
                             ],
-                            "body": "{\n  \"data\": [\n    {\n      \"naics\": \"<string>\",\n      \"title\": \"<string>\",\n      \"level\": \"4-digit\",\n      \"employment\": \"<integer,null>\",\n      \"employment_rse_pct\": \"<number,null>\",\n      \"wages\": {\n        \"hourly\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"annual\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"mean_rse_pct\": \"<number,null>\"\n      },\n      \"pct_of_industry_employment\": \"<number,null>\",\n      \"pct_establishments_reporting\": \"<number,null>\",\n      \"share_of_all_rn_employment_pct\": \"<number,null>\",\n      \"flags\": [\n        \"<string>\",\n        \"<string>\"\n      ]\n    },\n    {\n      \"naics\": \"<string>\",\n      \"title\": \"<string>\",\n      \"level\": \"sector\",\n      \"employment\": \"<integer,null>\",\n      \"employment_rse_pct\": \"<number,null>\",\n      \"wages\": {\n        \"hourly\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"annual\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"mean_rse_pct\": \"<number,null>\"\n      },\n      \"pct_of_industry_employment\": \"<number,null>\",\n      \"pct_establishments_reporting\": \"<number,null>\",\n      \"share_of_all_rn_employment_pct\": \"<number,null>\",\n      \"flags\": [\n        \"<string>\",\n        \"<string>\"\n      ]\n    }\n  ],\n  \"meta\": {\n    \"attribution\": {\n      \"dataset\": \"<string>\",\n      \"dataset_version\": \"<string>\",\n      \"doi\": \"<uri>\",\n      \"license\": \"<string>\",\n      \"sources\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"checked_on\": \"<date>\",\n      \"docs\": \"<uri>\"\n    },\n    \"count\": \"<integer>\",\n    \"total\": \"<integer>\",\n    \"limit\": \"<integer>\",\n    \"offset\": \"<integer>\",\n    \"metric\": \"<string>\"\n  }\n}",
+                            "body": "{\n  \"data\": [\n    {\n      \"naics\": \"<string>\",\n      \"title\": \"<string>\",\n      \"level\": \"4-digit\",\n      \"employment\": \"<integer,null>\",\n      \"employment_rse_pct\": \"<number,null>\",\n      \"wages\": {\n        \"hourly\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"annual\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"mean_rse_pct\": \"<number,null>\"\n      },\n      \"pct_of_industry_employment\": \"<number,null>\",\n      \"pct_establishments_reporting\": \"<number,null>\",\n      \"share_of_all_rn_employment_pct\": \"<number,null>\",\n      \"flags\": [\n        \"<string>\",\n        \"<string>\"\n      ]\n    },\n    {\n      \"naics\": \"<string>\",\n      \"title\": \"<string>\",\n      \"level\": \"4-digit\",\n      \"employment\": \"<integer,null>\",\n      \"employment_rse_pct\": \"<number,null>\",\n      \"wages\": {\n        \"hourly\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"annual\": {\n          \"mean\": \"<number,null>\",\n          \"p10\": \"<number,null>\",\n          \"p25\": \"<number,null>\",\n          \"median\": \"<number,null>\",\n          \"p75\": \"<number,null>\",\n          \"p90\": \"<number,null>\"\n        },\n        \"mean_rse_pct\": \"<number,null>\"\n      },\n      \"pct_of_industry_employment\": \"<number,null>\",\n      \"pct_establishments_reporting\": \"<number,null>\",\n      \"share_of_all_rn_employment_pct\": \"<number,null>\",\n      \"flags\": [\n        \"<string>\",\n        \"<string>\"\n      ]\n    }\n  ],\n  \"meta\": {\n    \"attribution\": {\n      \"dataset\": \"<string>\",\n      \"dataset_version\": \"<string>\",\n      \"doi\": \"<uri>\",\n      \"license\": \"<string>\",\n      \"sources\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"checked_on\": \"<date>\",\n      \"docs\": \"<uri>\"\n    },\n    \"count\": \"<integer>\",\n    \"total\": \"<integer>\",\n    \"limit\": \"<integer>\",\n    \"offset\": \"<integer>\",\n    \"metric\": \"<string>\"\n  }\n}",
                             "cookie": [],
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "f1c6cea5-55be-480e-a457-85096505b024",
+                            "id": "420c1329-1eef-4d2a-9a34-e50808ff22e3",
                             "name": "Invalid parameter",
                             "originalRequest": {
                                 "url": {
@@ -2196,7 +2196,7 @@
                                                 "type": "text/plain"
                                             },
                                             "key": "level",
-                                            "value": "sector"
+                                            "value": "4-digit"
                                         }
                                     ],
                                     "variable": []
@@ -2235,7 +2235,7 @@
             "description": "Rankings, comparisons and wage position estimates.",
             "item": [
                 {
-                    "id": "e7c48734-2b67-48c2-a8d0-2b539d1b71be",
+                    "id": "2d3ef992-698b-4246-9d3f-de1ee44407b9",
                     "name": "Rank states by a metric",
                     "request": {
                         "name": "Rank states by a metric",
@@ -2301,7 +2301,7 @@
                     },
                     "response": [
                         {
-                            "id": "69151abc-cc7d-4668-9849-c3a8caade5d2",
+                            "id": "f361edb4-b134-4680-939f-03ede4ab6087",
                             "name": "OK",
                             "originalRequest": {
                                 "url": {
@@ -2393,7 +2393,7 @@
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "53e52992-b7a3-4558-a221-1c78166bdda6",
+                            "id": "d00d8670-6578-4295-b784-27a187e7e3f2",
                             "name": "Invalid parameter",
                             "originalRequest": {
                                 "url": {
@@ -2473,7 +2473,7 @@
                     }
                 },
                 {
-                    "id": "378e224e-ed59-42a3-b1b5-59a47533a4c7",
+                    "id": "8c24dbdc-bc9b-4019-9ddd-d15daede0482",
                     "name": "Rank metro areas by a wage or employment metric",
                     "request": {
                         "name": "Rank metro areas by a wage or employment metric",
@@ -2531,7 +2531,7 @@
                                         "type": "text/plain"
                                     },
                                     "key": "type",
-                                    "value": "nonmetropolitan"
+                                    "value": "metropolitan"
                                 }
                             ],
                             "variable": []
@@ -2548,7 +2548,7 @@
                     },
                     "response": [
                         {
-                            "id": "0003045b-b4fd-4386-9f6c-75bff99b68a2",
+                            "id": "e228dfde-01a7-4d60-9534-cf325aae8169",
                             "name": "OK",
                             "originalRequest": {
                                 "url": {
@@ -2604,7 +2604,7 @@
                                                 "type": "text/plain"
                                             },
                                             "key": "type",
-                                            "value": "nonmetropolitan"
+                                            "value": "metropolitan"
                                         }
                                     ],
                                     "variable": []
@@ -2649,7 +2649,7 @@
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "aaddf4e8-c369-4b96-a599-76b762b7cbe7",
+                            "id": "69ccf30b-2747-4fb0-808f-6583d5214320",
                             "name": "Invalid parameter",
                             "originalRequest": {
                                 "url": {
@@ -2705,7 +2705,7 @@
                                                 "type": "text/plain"
                                             },
                                             "key": "type",
-                                            "value": "nonmetropolitan"
+                                            "value": "metropolitan"
                                         }
                                     ],
                                     "variable": []
@@ -2732,7 +2732,7 @@
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "4bf621ed-a92e-4dac-b2fe-036a0b65fa59",
+                            "id": "757fe158-ed75-448f-b2b8-b186b53493c6",
                             "name": "Unknown state, metro area or occupation",
                             "originalRequest": {
                                 "url": {
@@ -2788,7 +2788,7 @@
                                                 "type": "text/plain"
                                             },
                                             "key": "type",
-                                            "value": "nonmetropolitan"
+                                            "value": "metropolitan"
                                         }
                                     ],
                                     "variable": []
@@ -2821,7 +2821,7 @@
                     }
                 },
                 {
-                    "id": "e092fadd-1ff3-4f57-97b9-792742679fad",
+                    "id": "2bfa7530-64bb-41e6-87c4-ceedbe70c139",
                     "name": "Compare 2-10 states side by side",
                     "request": {
                         "name": "Compare 2-10 states side by side",
@@ -2868,7 +2868,7 @@
                     },
                     "response": [
                         {
-                            "id": "487dd475-7b96-4eb0-a0fa-54e74302d806",
+                            "id": "073c891b-926a-4629-963e-ab9821426d8b",
                             "name": "OK",
                             "originalRequest": {
                                 "url": {
@@ -2936,12 +2936,12 @@
                                     "value": "<string>"
                                 }
                             ],
-                            "body": "{\n  \"data\": {\n    \"metrics\": [\n      \"<string>\",\n      \"<string>\"\n    ],\n    \"rows\": [\n      {\n        \"code\": \"<string>\",\n        \"name\": \"<string>\",\n        \"values\": {\n          \"enim__da\": \"<number,null>\",\n          \"sit_4\": \"<number,null>\"\n        },\n        \"annual_median_vs_us_pct\": \"<number,null>\"\n      },\n      {\n        \"code\": \"<string>\",\n        \"name\": \"<string>\",\n        \"values\": {\n          \"Excepteur_7\": \"<number,null>\",\n          \"pariatur_434\": \"<number,null>\"\n        },\n        \"annual_median_vs_us_pct\": \"<number,null>\"\n      }\n    ],\n    \"highest\": {\n      \"aliqua_8\": \"<string,null>\",\n      \"quis93\": \"<string,null>\"\n    }\n  },\n  \"meta\": {\n    \"attribution\": {\n      \"dataset\": \"<string>\",\n      \"dataset_version\": \"<string>\",\n      \"doi\": \"<uri>\",\n      \"license\": \"<string>\",\n      \"sources\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"checked_on\": \"<date>\",\n      \"docs\": \"<uri>\"\n    },\n    \"count\": \"<integer>\",\n    \"total\": \"<integer>\",\n    \"limit\": \"<integer>\",\n    \"offset\": \"<integer>\",\n    \"metric\": \"<string>\"\n  }\n}",
+                            "body": "{\n  \"data\": {\n    \"metrics\": [\n      \"<string>\",\n      \"<string>\"\n    ],\n    \"rows\": [\n      {\n        \"code\": \"<string>\",\n        \"name\": \"<string>\",\n        \"values\": {\n          \"sit_55\": \"<number,null>\",\n          \"ullamco8e6\": \"<number,null>\",\n          \"veniam_a\": \"<number,null>\"\n        },\n        \"annual_median_vs_us_pct\": \"<number,null>\"\n      },\n      {\n        \"code\": \"<string>\",\n        \"name\": \"<string>\",\n        \"values\": {\n          \"cillum_5d\": \"<number,null>\",\n          \"dolore_5fb\": \"<number,null>\"\n        },\n        \"annual_median_vs_us_pct\": \"<number,null>\"\n      }\n    ],\n    \"highest\": {\n      \"elit_2\": \"<string,null>\",\n      \"ut29\": \"<string,null>\"\n    }\n  },\n  \"meta\": {\n    \"attribution\": {\n      \"dataset\": \"<string>\",\n      \"dataset_version\": \"<string>\",\n      \"doi\": \"<uri>\",\n      \"license\": \"<string>\",\n      \"sources\": [\n        \"<string>\",\n        \"<string>\"\n      ],\n      \"checked_on\": \"<date>\",\n      \"docs\": \"<uri>\"\n    },\n    \"count\": \"<integer>\",\n    \"total\": \"<integer>\",\n    \"limit\": \"<integer>\",\n    \"offset\": \"<integer>\",\n    \"metric\": \"<string>\"\n  }\n}",
                             "cookie": [],
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "77bb436f-9e02-4fb9-8824-27bab063edd7",
+                            "id": "3cf856fb-4310-4f06-b6a4-00c12a26e996",
                             "name": "Invalid parameter",
                             "originalRequest": {
                                 "url": {
@@ -2996,7 +2996,7 @@
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "bf28cf0e-563c-47ad-9547-830f103862a0",
+                            "id": "50fe2924-550c-4fa3-b668-19d620cfcdd0",
                             "name": "Unknown state, metro area or occupation",
                             "originalRequest": {
                                 "url": {
@@ -3057,7 +3057,7 @@
                     }
                 },
                 {
-                    "id": "ae3fb1e6-bed2-4e24-9486-52baf59d5b34",
+                    "id": "ed0dfe77-4573-412d-949c-b17aeec2b0ed",
                     "name": "Estimate where a salary falls in an area's RN wage distribution",
                     "request": {
                         "name": "Estimate where a salary falls in an area's RN wage distribution",
@@ -3096,7 +3096,7 @@
                                         "type": "text/plain"
                                     },
                                     "key": "basis",
-                                    "value": "hourly"
+                                    "value": "annual"
                                 }
                             ],
                             "variable": []
@@ -3113,7 +3113,7 @@
                     },
                     "response": [
                         {
-                            "id": "7b03f7e4-d330-466a-9448-678946ffdb67",
+                            "id": "9b04765c-4195-4a2b-a844-124bbb247c06",
                             "name": "OK",
                             "originalRequest": {
                                 "url": {
@@ -3150,7 +3150,7 @@
                                                 "type": "text/plain"
                                             },
                                             "key": "basis",
-                                            "value": "hourly"
+                                            "value": "annual"
                                         }
                                     ],
                                     "variable": []
@@ -3195,7 +3195,7 @@
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "af3b91ea-0f02-4646-b677-e7a95f5e9c73",
+                            "id": "60c6f9a5-edb8-45e8-992a-c4097a4b1569",
                             "name": "Invalid parameter",
                             "originalRequest": {
                                 "url": {
@@ -3232,7 +3232,7 @@
                                                 "type": "text/plain"
                                             },
                                             "key": "basis",
-                                            "value": "hourly"
+                                            "value": "annual"
                                         }
                                     ],
                                     "variable": []
@@ -3259,7 +3259,7 @@
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "fa55a3a8-3423-498d-9a7f-f4a5e62bda24",
+                            "id": "9b42ea0b-d2c5-4498-bffd-b7259bccacae",
                             "name": "Unknown state, metro area or occupation",
                             "originalRequest": {
                                 "url": {
@@ -3296,7 +3296,7 @@
                                                 "type": "text/plain"
                                             },
                                             "key": "basis",
-                                            "value": "hourly"
+                                            "value": "annual"
                                         }
                                     ],
                                     "variable": []
@@ -3335,7 +3335,7 @@
             "description": "Dataset version, sources, citation and counts.",
             "item": [
                 {
-                    "id": "f79188a9-f357-41c4-b47d-f77bc3f31b1b",
+                    "id": "5c23727f-1456-48ab-a1b0-96b6f16f7cd4",
                     "name": "Dataset metadata, sources, citation and counts",
                     "request": {
                         "name": "Dataset metadata, sources, citation and counts",
@@ -3363,7 +3363,7 @@
                     },
                     "response": [
                         {
-                            "id": "976e02b7-493b-43c1-84b7-5d353b7669a9",
+                            "id": "cad3455e-f316-4b0b-87b4-cdec81a41277",
                             "name": "OK",
                             "originalRequest": {
                                 "url": {
@@ -3417,7 +3417,7 @@
                             "_postman_previewlanguage": "json"
                         },
                         {
-                            "id": "1b243277-18f7-4985-9e35-cf9cae602364",
+                            "id": "19b502db-9c05-4ea4-b2e2-9cb1751366c3",
                             "name": "Invalid parameter",
                             "originalRequest": {
                                 "url": {
@@ -3465,11 +3465,11 @@
     "variable": [
         {
             "key": "baseUrl",
-            "value": "https://api.roundlyhq.com"
+            "value": "https://roundlyhq.com/data/api"
         }
     ],
     "info": {
-        "_postman_id": "3381017b-6b69-4456-aa7b-6357b83eb709",
+        "_postman_id": "4e345b8b-c4dd-4882-b50c-b9724bde4115",
         "name": "US RN Labor Market API",
         "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
         "description": {

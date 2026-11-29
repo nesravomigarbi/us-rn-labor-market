@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { handle } from "../src/app.js";
 
-const BASE = "https://api.roundlyhq.com";
+const BASE = "https://roundlyhq.com/data/api";
 async function get(path, init) {
   const res = await handle(new Request(BASE + path, init));
   const type = res.headers.get("content-type") || "";
@@ -131,4 +131,21 @@ test("docs, openapi and discovery files", async () => {
   assert.match(cat.res.headers.get("content-type"), /linkset\+json/);
   assert.equal((await get("/apis.json")).body.apis.length, 1);
   assert.equal((await get("/health")).body.status, "ok");
+});
+
+test("base path handling", async () => {
+  const bare = await handle(new Request("https://roundlyhq.com/data/api"));
+  assert.equal(bare.status, 301);
+  assert.equal(bare.headers.get("location"), "https://roundlyhq.com/data/api/");
+  const outside = await handle(new Request("https://roundlyhq.com/v1/states"));
+  assert.equal(outside.status, 404);
+  const docs = await (await handle(new Request("https://roundlyhq.com/data/api/"))).text();
+  assert.match(docs, /href="\/data\/api\/v1\/states\/CA"/);
+  assert.match(docs, /<link rel="canonical" href="https:\/\/roundlyhq.com\/data\/api\/">/);
+  const spec = await (await handle(new Request("https://roundlyhq.com/data/api/openapi.json"))).json();
+  assert.equal(spec.servers[0].url, "https://roundlyhq.com/data/api");
+  const apis = await (await handle(new Request("https://roundlyhq.com/data/api/apis.json"))).json();
+  assert.equal(apis.apis[0].baseURL, "https://roundlyhq.com/data/api/v1");
+  const meta = await (await handle(new Request("https://roundlyhq.com/data/api/v1/meta"))).json();
+  assert.equal(meta.meta.attribution.docs, "https://roundlyhq.com/data/api/");
 });

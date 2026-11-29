@@ -95,6 +95,6 @@ A `CITATION.cff` file is included.
 
 Code: MIT (see `LICENSE-MIT`). Bundled data: CC BY 4.0 (see `LICENSE-DATA`). BLS figures are U.S. federal government works in the public domain; state projections are public labor market information from state agencies via Projections Central. See `LICENSE-NOTICE`.
 
-The same data is available as a Python package (`pip install us-rn-labor-market`) and as a free JSON API (`api.roundlyhq.com/v1`, see the repository).
+The same data is available as a Python package (`pip install us-rn-labor-market`) and as a free JSON API (`roundlyhq.com/data/api/v1`, see the repository).
 
 Maintained by [Roundly](https://roundlyhq.com/).
