@@ -130,9 +130,10 @@ function sortRows(rows, params, defaultOrder = "desc") {
   if (!sort) return rows;
   const m = metric(sort);
   const ranked = new Map(
-    (rows[0] && "primary_state" in rows[0]
-      ? lib.rankMetros(m, { order: order(params.get("order") || defaultOrder) })
-      : lib.rankStates(m, { order: order(params.get("order") || defaultOrder), includeTerritories: true })
+    wrapLib(() =>
+      rows[0] && "primary_state" in rows[0]
+        ? lib.rankMetros(m, { order: order(params.get("order") || defaultOrder) })
+        : lib.rankStates(m, { order: order(params.get("order") || defaultOrder), includeTerritories: true }),
     ).map((r, i) => [r.code, i]),
   );
   return rows.slice().sort((a, b) => (ranked.get(a.code) ?? Infinity) - (ranked.get(b.code) ?? Infinity));

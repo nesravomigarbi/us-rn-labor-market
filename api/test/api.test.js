@@ -104,6 +104,8 @@ test("errors are JSON with proper status", async () => {
     ["/v1/compare?states=CA", 400, "invalid_parameter"],
     ["/v1/wage-position", 400, "invalid_parameter"],
     ["/v1/rankings/metros?metric=openings_per_100", 400, "invalid_parameter"],
+    ["/v1/metros?sort=projected_change_pct", 400, "invalid_parameter"],
+    ["/v1/states/TX/metros?sort=avg_annual_openings", 400, "invalid_parameter"],
     ["/v1/states?include_territories=maybe", 400, "invalid_parameter"],
   ];
   for (const [path, status, code] of cases) {
